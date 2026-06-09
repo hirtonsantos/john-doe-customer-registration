@@ -1,9 +1,9 @@
-import { Router } from 'express'
+import { Router, type Router as RouterType } from 'express'
 import { customerSchema } from '@app/shared'
 import { validate } from '../middleware/validate'
 import { CustomerService } from '../services/customer.service'
 
-const router = Router()
+const router: RouterType = Router()
 const customerService = new CustomerService()
 
 // POST /api/customers — Cadastrar novo cliente

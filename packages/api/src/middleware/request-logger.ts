@@ -3,7 +3,7 @@ import { log, generateTraceId } from '../lib/logger'
 
 export function requestLogger(req: Request, res: Response, next: NextFunction) {
   const traceId = generateTraceId()
-  ;(req as Record<string, unknown>).traceId = traceId
+  ;(req as unknown as Record<string, unknown>).traceId = traceId
   const start = Date.now()
 
   res.on('finish', () => {

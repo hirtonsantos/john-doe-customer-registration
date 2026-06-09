@@ -1,7 +1,7 @@
-import { Router } from 'express'
+import { Router, type Router as RouterType } from 'express'
 import { getDb } from '../lib/mongo'
 
-const router = Router()
+const router: RouterType = Router()
 
 // GET /api/logs — Consultar logs recentes
 router.get('/', async (req, res, next) => {
