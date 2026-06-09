@@ -1,0 +1,31 @@
+{
+  "name": "john-doe-customer-registration",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Customer registration form — Full stack TypeScript application",
+  "scripts": {
+    "dev": "pnpm --parallel -r run dev",
+    "dev:api": "pnpm --filter @app/api run dev",
+    "dev:web": "pnpm --filter @app/web run dev",
+    "build": "pnpm --filter @app/shared run build && pnpm --parallel --filter @app/api --filter @app/web run build",
+    "test": "pnpm -r run test",
+    "test:api": "pnpm --filter @app/api run test",
+    "test:web": "pnpm --filter @app/web run test",
+    "lint": "eslint 'packages/*/src/**/*.{ts,tsx}'",
+    "format": "prettier --write 'packages/*/src/**/*.{ts,tsx}'",
+    "db:generate": "pnpm --filter @app/api run db:generate",
+    "db:migrate": "pnpm --filter @app/api run db:migrate",
+    "db:seed": "pnpm --filter @app/api run db:seed"
+  },
+  "type": "module",
+  "engines": {
+    "node": ">=18"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.9.0",
+    "eslint": "^9.9.0",
+    "eslint-config-prettier": "^9.1.0",
+    "prettier": "^3.3.0",
+    "typescript-eslint": "^8.3.0"
+  }
+}
