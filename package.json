@@ -17,6 +17,7 @@
     "db:migrate": "pnpm --filter @app/api run db:migrate",
     "db:seed": "pnpm --filter @app/api run db:seed"
   },
+  "packageManager": "pnpm@10.20.0",
   "type": "module",
   "engines": {
     "node": ">=18"
